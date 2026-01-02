@@ -1,0 +1,55 @@
+.container {
+  max-width: 900px;
+  margin: 30px auto;
+  background: #f9fafc;
+  padding: 20px;
+  border-radius: 10px;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+}
+
+.employee-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.employee-form input {
+  flex: 1;
+  padding: 8px;
+}
+
+.employee-form button {
+  background: #ff3d00;
+  color: white;
+  border: none;
+  padding: 8px 16px;
+  border-radius: 5px;
+}
+
+.employee-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.employee-table th {
+  background: #673ab7;
+  color: white;
+  padding: 10px;
+}
+
+.employee-table td {
+  padding: 8px;
+  text-align: center;
+}
+
+.delete-btn {
+  background: #e53935;
+  color: white;
+  border: none;
+  padding: 5px 10px;
+  border-radius: 5px;
+}
