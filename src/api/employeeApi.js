@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:8081/api/employees";
+const API_URL = "http://localhost:9090/api/employees";
 
 export const getEmployees = () => axios.get(API_URL);
 export const addEmployee = (employee) => axios.post(API_URL, employee);

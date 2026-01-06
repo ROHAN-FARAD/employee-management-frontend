@@ -1,5 +1,5 @@
 import React, { useEffect, useState } from "react";
-import { getEmployees, addEmployee } from "../api/employeeApi";
+import { getEmployees, addEmployee,  deleteEmployee } from "../api/employeeApi";
 import EmployeeForm from "../components/EmployeeForm";
 import EmployeeList from "../components/EmployeeList";
 
